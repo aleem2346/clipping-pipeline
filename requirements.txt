@@ -1,0 +1,4 @@
+requests>=2.31
+yt-dlp>=2026.1.1
+gdown>=5.2
+Pillow>=10.3

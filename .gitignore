@@ -1,0 +1,14 @@
+# secrets and personal data
+config.json
+.env
+posts.csv
+# big or daily-changing files
+work/
+ready/
+reports/*
+!reports/.gitkeep
+assets/music/*
+!assets/music/README.md
+__pycache__/
+*.pyc
+.venv/

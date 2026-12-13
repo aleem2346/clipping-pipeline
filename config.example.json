@@ -1,0 +1,5 @@
+{
+  "groq_api_key": "PASTE-YOUR-FREE-GROQ-KEY-HERE",
+  "min_budget_left_usd": 1000,
+  "max_campaign_age_days": 5
+}
